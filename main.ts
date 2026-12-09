@@ -13,8 +13,8 @@ const OUTPUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 const LINE =
   'SOL dips to $57.50 in the next 24 hours as the week-long slide keeps sellers in control.';
 
-// The gate only accepts 1-180 characters: fail loudly instead of submitting
-// an invalid entry.
+// The gate only accepts 1-180 characters in a single line: fail loudly
+// instead of submitting an invalid entry.
 if (LINE.length < 1 || LINE.length > 180) {
   throw new Error(`entry.txt must be 1-180 characters, got ${LINE.length}`);
 }
